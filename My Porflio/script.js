@@ -2,7 +2,7 @@
 console.log('JavaScript is connected!');
 
 // A2: Store a string, a number, and an array, then log their values.
-const studentName = 'Sergio';
+const studentName = 'Jose Aguilar';
 let studyYear = 3;
 const skills = ['Java', 'Artificial intelligence', 'Computer hardware'];
 
