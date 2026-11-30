@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <header id="portfolio-header">
+    <img class="profile-photo" src="./profile.jpg" alt="Four people together at a graduation celebration.">
+    <h1>My Portfolio</h1>
+    <p>Computer Science Student and Soccer Player</p>
+    <p id="time-greeting">Welcome to my portfolio.</p>
+    <button type="button" id="theme-button" aria-pressed="false">Dark mode</button>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="hobbies.html">Hobbies</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Summary</h2>
+      <p>I am 21 years old and was born in Nogales, Arizona. I later moved to the Bay Area in California. I am currently studying computer science. I originally came to college on a soccer scholarship, but I felt I was unfairly removed from the team. My dream is to help my parents and be able to support my family. I also want to keep improving and become a better version of myself.</p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <h3>Computer Science</h3>
+      <p>Junior | Expected graduation: Spring 2028</p>
+      <p>Previously attended Evergreen Valley College and CSUMB.</p>
+    </section>
+
+    <section>
+      <h2>Work Experience</h2>
+
+      <h3>McDonald's</h3>
+      <p>Current worker</p>
+
+      <h3>Allied Universal - Apple</h3>
+      <p>Security Specialist | 2025 - Present</p>
+      <ul>
+        <li>Enforce access controls for Secure Operations Rooms to protect sensitive information and physical assets.</li>
+        <li>Assess potential threats and stay alert to security risks.</li>
+        <li>Monitor surveillance systems and write detailed incident reports.</li>
+      </ul>
+
+      <h3>Allied Universal - Event Service</h3>
+      <p>Security Guard | 2025</p>
+      <ul>
+        <li>Conducted safety screenings and secured event areas to prevent unauthorized access.</li>
+        <li>Worked with event staff and local authorities to respond to incidents.</li>
+        <li>Managed crowds and directed attendees to help keep events safe and organized.</li>
+      </ul>
+
+      <h3>Planet Fitness</h3>
+      <p>Member Services Representative | 2024 - 2025</p>
+      <ul>
+        <li>Processed memberships, helped with check-ins, and answered member questions.</li>
+        <li>Checked facility cleanliness, equipment organization, and safety.</li>
+        <li>Handled payments and maintained administrative records.</li>
+      </ul>
+
+      <h3>Levi's Stadium</h3>
+      <p>Valet Attendant | 2021 - 2023</p>
+      <ul>
+        <li>Helped guests while safely handling and protecting their vehicles.</li>
+        <li>Followed schedules and safety procedures in a busy environment.</li>
+        <li>Communicated with guests and helped solve problems.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <ul>
+        <li>Guard Card</li>
+        <li>Fluent Spanish</li>
+        <li>Java</li>
+        <li>AI</li>
+        <li>Computers and hardware</li>
+        <li>Window tinting</li>
+        <li>Finance</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Achievements</h2>
+      <ul>
+        <li>Athletic scholarship</li>
+        <li>Multiple soccer awards</li>
+      </ul>
+    </section>
+
+    <section id="interests">
+      <h2>My Interests</h2>
+      <p>Click an activity to read a little more about it.</p>
+      <button type="button" class="interest-card" data-detail="Soccer has been a big part of my life. I received an athletic scholarship and earned several soccer awards."
+              aria-expanded="false" aria-controls="soccer-detail">
+        <span class="card-title">Playing Soccer</span>
+        <span class="card-detail" id="soccer-detail"></span>
+      </button>
+      <button type="button" class="interest-card" data-detail="I like working out and staying active. It is one of the ways I spend my free time."
+              aria-expanded="false" aria-controls="workout-detail">
+        <span class="card-title">Working Out</span>
+        <span class="card-detail" id="workout-detail"></span>
+      </button>
+      <button type="button" class="interest-card" data-detail="I enjoy eating food and spending time with friends. Both are things I like to do when I am free."
+              aria-expanded="false" aria-controls="food-detail">
+        <span class="card-title">Eating Food</span>
+        <span class="card-detail" id="food-detail"></span>
+      </button>
+    </section>
+
+    <section id="learning-list">
+      <h2>Skills to Learn</h2>
+      <p>Suggest a skill that I could learn next.</p>
+      <label for="skill-input">Skill suggestion</label>
+      <div class="skill-entry">
+        <input type="text" id="skill-input" name="skill_suggestion" maxlength="60"
+               placeholder="For example, Python" aria-describedby="skill-feedback">
+        <button type="button" id="add-skill">Add Skill</button>
+      </div>
+      <p id="skill-feedback" role="status" aria-live="polite"></p>
+      <ul id="suggested-skills"></ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p id="demo-note">This is a demonstration form. Messages are not sent or saved.</p>
+      <p>Fields marked with * are required.</p>
+
+      <form id="contact-form" action="#contact" method="get" aria-describedby="demo-note">
+        <label for="full-name">Full Name *</label>
+        <input type="text" id="full-name" name="full_name" autocomplete="name"
+               required minlength="2" maxlength="80">
+
+        <label for="email-address">Email Address *</label>
+        <input type="email" id="email-address" name="email_address"
+               autocomplete="email" required>
+
+        <label for="contact-reason">Reason for Contacting *</label>
+        <select id="contact-reason" name="contact_reason" required>
+          <option value="">Select a reason</option>
+          <option value="soccer">Soccer opportunity</option>
+          <option value="job">Internship or job opportunity</option>
+          <option value="project">Project collaboration</option>
+          <option value="question">General question</option>
+        </select>
+
+        <label for="contact-date">Preferred Contact Date (optional)</label>
+        <input type="date" id="contact-date" name="preferred_contact_date">
+
+        <label for="message">Message *</label>
+        <textarea id="message" name="message" rows="5" required
+                  minlength="10" maxlength="500" aria-describedby="message-hint"></textarea>
+        <p id="message-counter" aria-live="polite">0 / 500 characters</p>
+        <p id="message-hint">Please write between 10 and 500 characters.</p>
+
+        <button type="submit" name="submit_contact" value="demo" disabled>Send Message</button>
+        <p id="form-status" role="status" aria-live="polite"></p>
+        <noscript><p>Enable JavaScript to use this demonstration form.</p></noscript>
+      </form>
+    </section>
+  </main>
+
+  <footer id="portfolio-footer">
+    <button type="button" id="like-button">Likes: 0</button>
+    <p>&copy; 2026 My Portfolio | <a href="contact.html">Contact page</a></p>
+  </footer>
+</body>
+</html>
