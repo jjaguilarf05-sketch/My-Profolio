@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hobbies | My Portfolio</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <header id="portfolio-header">
+    <h1>My Hobbies</h1>
+    <p id="time-greeting">Welcome to my portfolio.</p>
+    <button type="button" id="theme-button" aria-pressed="false">Dark mode</button>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="hobbies.html" aria-current="page">Hobbies</a>
+    <a href="contact.html#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="interests">
+      <h2>What I Like To Do</h2>
+      <p>Click an activity to read a little more about it.</p>
+      <button type="button" class="interest-card" data-detail="Soccer has been a big part of my life. I received an athletic scholarship and earned several soccer awards."
+              aria-expanded="false" aria-controls="soccer-detail">
+        <span class="card-title">Playing Soccer</span>
+        <span class="card-detail" id="soccer-detail"></span>
+      </button>
+      <button type="button" class="interest-card" data-detail="I like working out and staying active. It is one of the ways I spend my free time."
+              aria-expanded="false" aria-controls="workout-detail">
+        <span class="card-title">Working Out</span>
+        <span class="card-detail" id="workout-detail"></span>
+      </button>
+      <button type="button" class="interest-card" data-detail="I enjoy eating food and spending time with friends. Both are things I like to do when I am free."
+              aria-expanded="false" aria-controls="food-detail">
+        <span class="card-title">Eating Food</span>
+        <span class="card-detail" id="food-detail"></span>
+      </button>
+    </section>
+
+    <section>
+      <h2>Other Things I Like</h2>
+      <ul>
+        <li>Hanging out with friends</li>
+        <li>Working</li>
+        <li>Taking a poop</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer id="portfolio-footer">
+    <p>&copy; 2026 My Portfolio | <a href="index.html">Home</a></p>
+  </footer>
+</body>
+</html>

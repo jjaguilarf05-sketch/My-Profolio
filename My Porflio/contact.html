@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | My Portfolio</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <header id="portfolio-header">
+    <h1>Contact</h1>
+    <p id="time-greeting">Welcome to my portfolio.</p>
+    <button type="button" id="theme-button" aria-pressed="false">Dark mode</button>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="hobbies.html">Hobbies</a>
+    <a href="#contact" aria-current="page">Contact</a>
+  </nav>
+
+  <main>
+    <section id="contact">
+      <h2>Contact Form</h2>
+      <p id="demo-note">This is a demonstration form. Messages are not sent or saved.</p>
+      <p>Fields marked with * are required.</p>
+
+      <form id="contact-form" action="#contact" method="get" aria-describedby="demo-note">
+        <label for="full-name">Full Name *</label>
+        <input type="text" id="full-name" name="full_name" autocomplete="name"
+               required minlength="2" maxlength="80">
+
+        <label for="email-address">Email Address *</label>
+        <input type="email" id="email-address" name="email_address"
+               autocomplete="email" required>
+
+        <label for="contact-reason">Reason for Contacting *</label>
+        <select id="contact-reason" name="contact_reason" required>
+          <option value="">Select a reason</option>
+          <option value="soccer">Soccer opportunity</option>
+          <option value="job">Internship or job opportunity</option>
+          <option value="project">Project collaboration</option>
+          <option value="question">General question</option>
+        </select>
+
+        <label for="contact-date">Preferred Contact Date (optional)</label>
+        <input type="date" id="contact-date" name="preferred_contact_date">
+
+        <label for="message">Message *</label>
+        <textarea id="message" name="message" rows="5" required
+                  minlength="10" maxlength="500" aria-describedby="message-hint"></textarea>
+        <p id="message-counter" aria-live="polite">0 / 500 characters</p>
+        <p id="message-hint">Please write between 10 and 500 characters.</p>
+
+        <button type="submit" name="submit_contact" value="demo" disabled>Send Message</button>
+        <p id="form-status" role="status" aria-live="polite"></p>
+        <noscript><p>Enable JavaScript to use this demonstration form.</p></noscript>
+      </form>
+    </section>
+  </main>
+
+  <footer id="portfolio-footer">
+    <p>&copy; 2026 My Portfolio | <a href="index.html">Home</a></p>
+  </footer>
+</body>
+</html>
